@@ -110,7 +110,7 @@ A Databricks AI/BI dashboard with three pages built on the Gold tables. Filters:
 
 **Page 3: Overdue Risk and Collections**
 
-![Overdue Risk and Collections](screenshots/overdue%20risk%20and%20collections.png)
+![Overdue Risk and Collections](screenshots/overdue%20risk%20and%20collections%20.png)
 
 ## Key Findings
 
