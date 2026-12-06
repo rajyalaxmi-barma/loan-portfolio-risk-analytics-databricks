@@ -85,7 +85,7 @@ The report date is fixed at 30 June 2026.
 
 ## Pipeline
 
-|[Pipeline graph](screenshots/pipeline graph.png)
+![Pipeline graph](screenshots/pipeline%20graph.png)
 
 ## Orchestration
 
@@ -94,7 +94,7 @@ The report date is fixed at 30 June 2026.
 1. `run pipeline` runs the Lakeflow pipeline (Bronze, Silver, Gold).
 2. `validate_data` runs the `banking validation` notebook, which prints the row count of every table. It runs only if the pipeline task succeeds.
 
-|[Workflow run](screenshots/workflow run.png)
+![Workflow run](screenshots/workflow%20run.png)
 
 ## Dashboard
 
@@ -102,15 +102,15 @@ A Databricks AI/BI dashboard with three pages built on the Gold tables. Filters:
 
 **Page 1: Portfolio Overview**
 
-|[Portfolio Overview](screenshots/portfolio overview.png)
+![Portfolio Overview](screenshots/portfolio%20overview.png)
 
 **Page 2: Repayment Performance**
 
-|[Repayment Performance](screenshots/repayment performance.png)
+![Repayment Performance](screenshots/repayment%20performance.png)
 
 **Page 3: Overdue Risk and Collections**
 
-|[Overdue Risk and Collections](screenshots/overdue risk and collections.png)
+![Overdue Risk and Collections](screenshots/overdue%20risk%20and%20collections.png)
 
 ## Key Findings
 
